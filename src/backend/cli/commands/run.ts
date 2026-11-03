@@ -17,7 +17,7 @@ import { sleep } from '../../utils/node-compat'
 import { checkDependencies } from '../../utils/shell'
 
 const REQUIRED_COMMANDS = ['rtl_fm', 'rtl_power', 'sox']
-const OPTIONAL_COMMANDS = ['satdump', 'sstv']
+const OPTIONAL_COMMANDS = ['gr_satellites', 'sstv']
 
 export async function runCommand(_args: string[]): Promise<void> {
   console.log(chalk.bold.cyan('\n  RFCapture - Multi-Signal RF Capture System\n'))
